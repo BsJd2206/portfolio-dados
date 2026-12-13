@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kabum!</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <style>
+        body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+.product-card {
+    display: flex;
+    background-color: white;
+    width: 300px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    margin: 20px;
+    padding: 20px;
+}
+
+.product-image img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.product-details {
+    margin-left: 20px;
+    flex-grow: 1;
+}
+
+.product-title {
+    font-size: 18px;
+    font-weight: bold;
+    color: #333;
+    margin: 0;
+}
+
+.product-rating {
+    display: flex;
+    align-items: center;
+    margin: 10px 0;
+}
+
+.stars {
+    color: gold;
+}
+
+.reviews {
+    font-size: 14px;
+    color: #777;
+    margin-left: 5px;
+}
+
+.product-description {
+    font-size: 14px;
+    color: #555;
+    margin: 10px 0;
+}
+
+.product-price {
+    font-size: 18px;
+    color: #e74c3c;
+    font-weight: bold;
+}
+
+.old-price {
+    text-decoration: line-through;
+    color: #aaa;
+    font-size: 14px;
+    margin-right: 10px;
+}
+
+.new-price {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.discount {
+    color: green;
+    font-size: 14px;
+}
+
+.payment-options {
+    font-size: 14px;
+    color: #555;
+    margin-top: 10px;
+}
+
+.action {
+    margin-top: 20px;
+}
+
+.buy-now {
+    background-color: #e74c3c;
+    color: white;
+    padding: 10px 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    width: 100%;
+}
+
+.buy-now:hover {
+    background-color: #c0392b;
+}
+    </style>
+    <div class="product-card">
+        <div class="product-image">
+            <img src="https://www.kabum.com.br/_next/image?url=https%3A%2F%2Fimages.kabum.com.br%2Fprodutos%2Ffotos%2F165133%2Fplaca-mae-asus-tuf-gaming-a520m-plus-ii-amd-am4-matx-ddr4-preto-90mb17g0-m0eay0_1736968906_m.jpg&w=256&q=75" alt="Placa-Mãe ASUS TUF GAMING">
+        </div>
+        <div class="product-details">
+            <h2 class="product-title">Placa-Mãe ASUS TUF GAMING A520M-PLUS II, AMD AM4, mATX, DDR4, Preto</h2>
+            <div class="product-rating">
+                <span class="stars">★★★★★</span>
+                <span class="reviews">(1004)</span>
+            </div>
+            <p class="product-description">AMD AM4, mATX, DDR4, Preto - 90MB17G0-M0EAY0</p>
+            <div class="product-price">
+                <span class="old-price">R$ 780,22</span>
+                <span class="new-price">R$ 569,99</span>
+                <span class="discount">-14%</span>
+            </div>
+            <div class="payment-options">
+                <p>À vista no PIX ou até 10x de R$ 67,05</p>
+            </div>
+            <div class="action">
+                <button class="buy-now">Comprar</button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
