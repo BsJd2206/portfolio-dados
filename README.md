@@ -1,6 +1,6 @@
 # Portfólio de estudos — Beatriz Sena Jardim
 
-Exercícios do curso Técnico em Desenvolvimento de Sistemas (ETEC Rodrigues de Abreu), com foco na área de dados.
+Exercícios do curso Técnico em Desenvolvimento de Sistemas (ETEC Rodrigues de Abreu), já concluído. Atualmente curso Ciência de Dados na Uninter.
 
 | Pasta | Conteúdo |
 |---|---|
